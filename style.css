@@ -1,0 +1,58 @@
+
+/* Website background */
+body {
+    background: pink;
+
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Birthday card */
+.birthday-card {
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Main heading */
+h1 {
+    color: #ff4f81;
+    font-size: 35px;
+}
+
+/* Sub heading */
+h2 {
+    color: #555;
+}
+
+/* Birthday message */
+p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* Surprise button */
+button {
+    background: #ff4f81;
+    color: white;
+
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 25px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
